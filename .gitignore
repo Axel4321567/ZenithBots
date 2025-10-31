@@ -1,0 +1,203 @@
+# ====================================
+# ARCHIVOS SENSIBLES - NUNCA SUBIR
+# ====================================
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+*.env
+config.py
+secrets.json
+credentials.json
+
+# Tokens y claves
+*token*
+*secret*
+*key*
+*.pem
+*.key
+*.cert
+
+# ====================================
+# PYTHON
+# ====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+virtualenv/
+.virtualenvs/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# pyenv
+.python-version
+
+# ====================================
+# NODE.JS
+# ====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+
+# ====================================
+# IDEs Y EDITORES
+# ====================================
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+.vs/
+
+# ====================================
+# SISTEMAS OPERATIVOS
+# ====================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ====================================
+# LOGS Y DEBUGGING
+# ====================================
+*.log
+logs/
+*.log.*
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+debug.log
+error.log
+
+# ====================================
+# ARCHIVOS TEMPORALES
+# ====================================
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+*~
+.tmp/
+tmp/
+temp/
+
+# ====================================
+# ARCHIVOS DE BACKUP
+# ====================================
+*.bak
+*.backup
+*.old
+*~
+
+# ====================================
+# BASE DE DATOS
+# ====================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# ====================================
+# ARCHIVOS DE AUDIO/VIDEO (si caches)
+# ====================================
+*.mp3
+*.mp4
+*.wav
+*.avi
+*.mov
+downloads/
+cache/
+
+# ====================================
+# ARCHIVOS DE CONFIGURACIÓN LOCAL
+# ====================================
+config/local.json
+config/development.json
+.env.*.local
+
+# ====================================
+# RENDER Y DEPLOYMENT
+# ====================================
+.render/
+.deployment/
+
+# ====================================
+# OTROS
+# ====================================
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
